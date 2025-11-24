@@ -1,0 +1,16 @@
+scenario,penalty,max_score,substring,end_i,end_j
+uniform,2,3,SYS,68,7
+uniform,2,2,IB,6,82
+uniform,2,3,FZG,10,83
+uniform,2,2,XX,2,26
+uniform,2,3,ETQ,32,24
+english,1,28,OZRZPTIRWWUTLPTOSGZST,47,40
+english,2,17,AT,3,77
+english,3,17,AT,20,61
+english,4,13,OQT,51,2
+english,5,20,EQTL,56,81
+english,7,19,EI,64,58
+english,8,13,SN,69,95
+english,9,15,EU,66,38
+english,10,15,NO,41,68
+english,12,13,HN,40,68

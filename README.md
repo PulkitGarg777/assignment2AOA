@@ -25,18 +25,3 @@ CSV columns: `scenario,penalty,max_score,substring,end_i,end_j`.
 Datasets: 10x10, 10x100, 10x1000, 100x1000, 1000x1000.
 CSV columns: `dataset,max_size,top_i,top_j,bottom_i,bottom_j,time_us,memory_bytes`.
 
-### Plotting
-Install Python packages if needed:
-```powershell
-pip install matplotlib pandas
-python plot_results.py
-```
-Generates `problem1_scores.png` and `problem2_runtime_memory.png`.
-
-### Deterministic Test
-Problem1 includes the example strings from prompt for verification.
-
-### Potential Extensions
-- Average multiple runs per penalty for tighter statistics.
-- Space optimization (rolling arrays) for Problem2.
-- Additional validation tests / unit tests.
